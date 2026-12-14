@@ -1,0 +1,53 @@
+key,label,category,kind,higher_is_better,availability,radar_axis,description
+goals,Goals,SCORING,COUNT,true,all,true,Goals scored (penalties included; own goals excluded). Source: Transfermarkt
+assists,Assists,CREATING,COUNT,true,all,false,Assists as counted by Transfermarkt
+yellow_cards,Yellow cards,DISCIPLINE,COUNT,false,all,false,Yellow cards. Source: Transfermarkt
+red_cards,Red cards,DISCIPLINE,COUNT,false,all,false,Red cards (a second yellow counts as red). Source: Transfermarkt
+np_goals,Non-penalty goals,SCORING,COUNT,true,event,false,Goals from open play and set pieces (penalties excluded). Source: event data
+pens_scored,Penalties scored,SCORING,COUNT,true,event,false,In-match penalties scored
+pens_taken,Penalties taken,SCORING,COUNT,true,event,false,In-match penalties taken
+shots,Shots,SCORING,COUNT,true,event,false,Shots (penalties included)
+np_shots,Non-penalty shots,SCORING,COUNT,true,event,false,Shots (penalties excluded)
+shots_on_target,Shots on target,SCORING,COUNT,true,event,false,Shots that were scored or saved
+shots_in_box,Shots in box,SCORING,COUNT,true,event,false,Shots taken inside the penalty area
+np_xg,Non-penalty xG,SCORING,COUNT,true,event,false,Non-penalty expected goals: the summed chance that each shot is scored. 2015-16: StatsBomb xG; 2017-18: my own model (Wyscout has no xG)
+headed_shots,Headed shots,AERIAL,COUNT,true,event,false,Shots with the head
+headed_goals,Headed goals,AERIAL,COUNT,true,event,false,Goals with the head
+key_passes,Key passes,CREATING,COUNT,true,event,true,Passes that set up a shot: the last pass to the shooter (assists included)
+xa,Expected assists (xA),CREATING,COUNT,true,event,true,The xG of the shots this player's passes set up (same xG source as np_xg)
+passes,Passes,PASSING,COUNT,true,event,false,Passes attempted
+passes_completed,Passes completed,PASSING,COUNT,true,event,false,Passes that reached a team-mate
+progressive_passes,Progressive passes,PASSING,COUNT,true,event,true,Completed passes that move the ball at least 25% closer to goal and start outside the own third
+passes_into_box,Passes into box,PASSING,COUNT,true,event,false,Completed passes ending in the opponent's penalty area that started outside it
+crosses,Crosses,PASSING,COUNT,true,event,false,Crosses attempted
+crosses_completed,Crosses completed,PASSING,COUNT,true,event,false,Crosses that reached a team-mate
+through_balls,Through balls,PASSING,COUNT,true,event,false,Through balls attempted
+dribbles,Dribbles,CARRYING,COUNT,true,event,false,Take-ons attempted
+dribbles_completed,Dribbles completed,CARRYING,COUNT,true,event,true,Take-ons that beat the opponent
+touches_in_box,Touches in box,CARRYING,COUNT,true,event,false,On-ball actions inside the opponent's penalty area
+aerials_won,Aerial duels won,AERIAL,COUNT,true,event,true,Aerial duels won
+aerials_lost,Aerial duels lost,AERIAL,COUNT,false,event,false,Aerial duels lost
+tackles,Tackles,DEFENDING,COUNT,true,event,false,Tackles attempted
+tackles_won,Tackles won,DEFENDING,COUNT,true,event,true,Tackles that won the ball
+interceptions,Interceptions,DEFENDING,COUNT,true,event,false,Opponent passes intercepted
+fouls_committed,Fouls committed,DISCIPLINE,COUNT,false,event,false,Fouls committed
+offsides,Offsides,DISCIPLINE,COUNT,false,event,false,Times caught offside
+progressive_carries,Progressive carries,CARRYING,COUNT,true,statsbomb,false,Carries that move the ball at least 25% closer to goal (at least 5 yards) and start outside the own third
+carries_into_box,Carries into box,CARRYING,COUNT,true,statsbomb,false,Carries that enter the opponent's penalty area
+dispossessed,Dispossessed,BALL_SECURITY,COUNT,false,statsbomb,false,Times tackled and lost the ball
+miscontrols,Miscontrols,BALL_SECURITY,COUNT,false,statsbomb,false,Poor touches that lost the ball
+recoveries,Ball recoveries,DEFENDING,COUNT,true,statsbomb,false,Loose balls recovered
+pressures,Pressures,DEFENDING,COUNT,true,statsbomb,false,Pressure applied to an opponent on the ball
+pressures_att_third,Pressures in attacking third,DEFENDING,COUNT,true,statsbomb,false,Pressures applied in the attacking third
+blocks,Blocks,DEFENDING,COUNT,true,statsbomb,false,Shots or passes blocked
+fouls_won,Fouls won,DISCIPLINE,COUNT,true,statsbomb,false,Fouls suffered
+conversion_pct,Conversion %,RATIO,RATIO,true,event,false,Non-penalty goals per non-penalty shot (in %)
+on_target_pct,Shots on target %,RATIO,RATIO,true,event,false,Shots on target per shot (in %)
+xg_per_shot,xG per shot,RATIO,RATIO,true,event,false,Average chance quality: non-penalty xG per non-penalty shot
+np_goals_minus_xg,Goals minus xG,RATIO,RATIO,true,event,false,Finishing over the season: non-penalty goals minus non-penalty xG (positive = scored more than expected)
+finishing_vs_xg,Finishing (G-xG)/xG,RATIO,RATIO,true,event,true,Finishing compared with the chances: (non-penalty goals - npxG) / npxG. +0.25 = 25% more goals than the chances were worth. Empty when npxG is under 3.0 (too few chances to judge)
+pass_completion_pct,Pass completion %,RATIO,RATIO,true,event,false,Passes completed per pass attempted (in %)
+cross_completion_pct,Cross completion %,RATIO,RATIO,true,event,false,Crosses completed per cross attempted (in %)
+dribble_success_pct,Dribble success %,RATIO,RATIO,true,event,false,Take-ons completed per take-on attempted (in %)
+aerial_win_pct,Aerial win %,RATIO,RATIO,true,event,false,Aerial duels won per aerial duel (in %)
+tackle_win_pct,Tackle win %,RATIO,RATIO,true,event,false,Tackles won per tackle attempted (in %)

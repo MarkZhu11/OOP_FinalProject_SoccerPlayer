@@ -1,0 +1,160 @@
+/* app.css: the look of the program (shared setting S5).
+   Risograph theme, soft inks. Light = paper + soft pink + mint. Dark (.root.dark) = blue-grey + grey-red.
+   All colours are looked-up -riso-* variables, so the dark mode only redefines the variables. */
+@font-face { font-family: 'Space Grotesk'; src: url('fonts/SpaceGrotesk-Regular.ttf'); }
+@font-face { font-family: 'Space Grotesk'; src: url('fonts/SpaceGrotesk-Bold.ttf'); }
+@font-face { font-family: 'Space Mono'; src: url('fonts/SpaceMono-Regular.ttf'); }
+@font-face { font-family: 'Space Mono'; src: url('fonts/SpaceMono-Bold.ttf'); }
+
+.root {
+    -riso-paper: #f4efe6;   -riso-card: #fbf8f2;    -riso-row-alt: #f3ede3;
+    -riso-ink: #2e3248;     -riso-ink-soft: #6c6f84; -riso-line: #2e3248;
+    -riso-a: #f4b6c6;       -riso-a-text: #2e3248;   /* soft pink: selected page, best cell */
+    -riso-b: #a8dcc8;       -riso-b-text: #2e3248;   /* mint: top bar, buttons, card titles */
+    -riso-a-deep: #d9738f;  -riso-b-deep: #3f9c80;   /* deeper versions for text and offset shadows */
+    -riso-hover: #e6f4ee;   -riso-select: #fde3ea;
+    -riso-bar: -riso-b;     -riso-status: #2e3248;   -riso-status-text: #f4efe6;
+    -fx-base: -riso-paper; -fx-background: -riso-paper; -fx-accent: -riso-a-deep;
+    -fx-focus-color: -riso-a-deep; -fx-faint-focus-color: transparent;
+    -fx-control-inner-background: -riso-card; -fx-control-inner-background-alt: -riso-row-alt;
+    -fx-selection-bar: -riso-select; -fx-selection-bar-non-focused: -riso-select; -fx-selection-bar-text: -riso-ink;
+    -fx-text-base-color: -riso-ink; -fx-text-background-color: -riso-ink; -fx-mark-color: -riso-ink;
+    CHART_COLOR_1: #3f9c80; CHART_COLOR_2: #d9738f; CHART_COLOR_3: #4a5a8c; CHART_COLOR_4: #c99a3e;
+    CHART_COLOR_5: #a8a6b3; CHART_COLOR_6: #3f9c80; CHART_COLOR_7: #d9738f; CHART_COLOR_8: #4a5a8c;
+    -fx-font-family: 'Space Grotesk'; -fx-font-size: 13px;
+    -fx-background-color: -riso-paper; -fx-background-image: url('grain_light.png'); -fx-background-repeat: repeat;
+}
+.root.dark {
+    -riso-paper: #2b3240;   -riso-card: #343c4c;    -riso-row-alt: #30384a;
+    -riso-ink: #e9e4da;     -riso-ink-soft: #a3abb9; -riso-line: #8e9aae;
+    -riso-a: #b86b68;       -riso-a-text: #f6efe6;   /* grey-red */
+    -riso-b: #5d6b82;       -riso-b-text: #f6efe6;   /* lighter blue-grey */
+    -riso-a-deep: #d38a85;  -riso-b-deep: #9fb2c9;
+    -riso-hover: #3d4659;   -riso-select: #4a3f4a;
+    -riso-bar: #222834;     -riso-status: #1d222c;   -riso-status-text: #a3abb9;
+    CHART_COLOR_1: #9fb2c9; CHART_COLOR_2: #d38a85; CHART_COLOR_3: #8fc7ae; CHART_COLOR_4: #d8c08a;
+    CHART_COLOR_5: #7b8496; CHART_COLOR_6: #9fb2c9; CHART_COLOR_7: #d38a85; CHART_COLOR_8: #8fc7ae;
+    -fx-background-image: url('grain_dark.png');
+}
+
+/* ---------- type ---------- */
+.label, .text { -fx-text-fill: -riso-ink; }
+.heading { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: -riso-ink;
+           -fx-effect: dropshadow(one-pass-box, -riso-a, 0, 0, 2, 2); }
+.app-name { -fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: -riso-ink;
+            -fx-effect: dropshadow(one-pass-box, -riso-a, 0, 0, 2, 1.5); }
+.section-title { -fx-font-family: 'Space Mono'; -fx-font-size: 11px; -fx-font-weight: bold; -fx-text-fill: -riso-a-deep; -fx-padding: 10 0 2 0; }
+.muted { -fx-text-fill: -riso-ink-soft; }
+.message { -fx-text-fill: -riso-b-deep; -fx-font-family: 'Space Mono'; }
+.note { -fx-text-fill: -riso-a-text; -fx-background-color: -riso-a; -fx-padding: 4 8; }
+.empty-state { -fx-font-size: 15px; -fx-text-fill: -riso-ink-soft; -fx-padding: 30 0; }
+
+/* ---------- top bar & status ---------- */
+.top-bar { -fx-background-color: -riso-bar; -fx-padding: 10 16; -fx-spacing: 16;
+           -fx-border-color: -riso-line; -fx-border-width: 0 0 2 0; }
+.top-bar .text-field.search-box { -fx-background-color: -riso-card; -fx-text-fill: -riso-ink; -fx-border-color: -riso-line; -fx-border-width: 2;
+              -fx-background-radius: 0; -fx-border-radius: 0; -fx-prompt-text-fill: -riso-ink-soft; -fx-font-family: 'Space Mono'; }
+.search-dropdown { -fx-background-color: -riso-card; -fx-border-color: -riso-line; -fx-border-width: 2;
+                   -fx-effect: dropshadow(one-pass-box, -riso-a, 0, 0, 5, 5); }
+.status-bar { -fx-background-color: -riso-status; -fx-padding: 4 12; }
+.status-bar .label, .status-bar .muted, .status-bar .message { -fx-text-fill: -riso-status-text; -fx-font-family: 'Space Mono'; -fx-font-size: 11px; }
+
+/* ---------- page tabs (outer) ---------- */
+.tab-pane { -fx-background-color: transparent; }
+.tab-pane > .tab-header-area { -fx-padding: 10 14 0 14; }
+.tab-pane > .tab-header-area > .tab-header-background { -fx-background-color: transparent; -fx-border-color: -riso-line; -fx-border-width: 0 0 2 0; }
+.tab-pane > .tab-header-area > .headers-region > .tab {
+    -fx-background-color: transparent; -fx-background-insets: 0; -fx-background-radius: 0; -fx-border-color: transparent; -fx-padding: 6 16; }
+.tab-pane > .tab-header-area > .headers-region > .tab .tab-label { -fx-text-fill: -riso-ink-soft; -fx-font-weight: bold; -fx-font-size: 14px; }
+.tab-pane > .tab-header-area > .headers-region > .tab:hover .tab-label { -fx-text-fill: -riso-ink; }
+.tab-pane > .tab-header-area > .headers-region > .tab:selected { -fx-background-color: -riso-a; -fx-border-color: -riso-line; -fx-border-width: 2 2 0 2; }
+.tab-pane > .tab-header-area > .headers-region > .tab:selected .tab-label { -fx-text-fill: -riso-a-text; }
+.tab-pane:focused > .tab-header-area > .headers-region > .tab:selected .focus-indicator { -fx-border-color: transparent; }
+.tab-pane > .tab-content-area { -fx-background-color: transparent; }
+
+/* ---------- section tabs (inner) ---------- */
+.sections > .tab-header-area { -fx-padding: 8 12 0 12; }
+.sections > .tab-header-area > .tab-header-background { -fx-border-width: 0; }
+.sections > .tab-header-area > .headers-region > .tab { -fx-padding: 3 12; }
+.sections > .tab-header-area > .headers-region > .tab .tab-label { -fx-font-family: 'Space Mono'; -fx-font-size: 12px; }
+.sections > .tab-header-area > .headers-region > .tab:selected {
+    -fx-background-color: transparent; -fx-border-color: transparent transparent -riso-b-deep transparent; -fx-border-width: 0 0 4 0; }
+.sections > .tab-header-area > .headers-region > .tab:selected .tab-label { -fx-text-fill: -riso-ink; }
+
+/* ---------- controls ---------- */
+.button { -fx-background-color: -riso-card; -fx-text-fill: -riso-ink; -fx-border-color: -riso-line; -fx-border-width: 2;
+          -fx-background-radius: 0; -fx-border-radius: 0; -fx-padding: 5 14; -fx-font-weight: bold; }
+.button:hover { -fx-background-color: -riso-hover; }
+.button:pressed { -fx-translate-x: 1; -fx-translate-y: 1; }
+.button.primary, .button:default { -fx-background-color: -riso-b; -fx-text-fill: -riso-b-text;
+          -fx-effect: dropshadow(one-pass-box, -riso-a, 0, 0, 4, 4); }
+.button.primary:hover, .button:default:hover { -fx-background-color: -riso-a; -fx-text-fill: -riso-a-text;
+          -fx-effect: dropshadow(one-pass-box, -riso-b, 0, 0, 4, 4); }
+.combo-box, .text-field, .spinner, .choice-box {
+    -fx-background-color: -riso-card; -fx-border-color: -riso-line; -fx-border-width: 1.5; -fx-background-radius: 0; -fx-border-radius: 0; }
+.text-field { -fx-text-fill: -riso-ink; -fx-prompt-text-fill: -riso-ink-soft; }
+.spinner .text-field { -fx-background-color: transparent; -fx-border-width: 0; }
+.combo-box .list-cell { -fx-text-fill: -riso-ink; -fx-background-color: transparent; }
+.combo-box-popup .list-view { -fx-background-color: -riso-card; -fx-border-color: -riso-line; -fx-border-width: 2; }
+.combo-box-popup .list-cell:hover, .combo-box-popup .list-cell:selected { -fx-background-color: -riso-select; -fx-text-fill: -riso-ink; }
+.check-box > .box, .radio-button > .radio { -fx-background-color: -riso-card; -fx-border-color: -riso-line; -fx-border-width: 1.5; -fx-background-radius: 0; -fx-border-radius: 0; }
+.radio-button > .radio { -fx-background-radius: 10; -fx-border-radius: 10; }
+.check-box:selected > .box { -fx-background-color: -riso-b; }
+.check-box:selected > .box > .mark { -fx-background-color: -riso-ink; }
+.radio-button:selected > .radio > .dot { -fx-background-color: -riso-a-deep; }
+.settings, .settings-scroll, .settings-scroll > .viewport { -fx-background-color: transparent; }
+.settings-scroll { -fx-border-color: -riso-line; -fx-border-width: 0 2 0 0; }
+
+/* ---------- tables & lists ---------- */
+.table-view, .list-view { -fx-background-color: -riso-card; -fx-border-color: -riso-line; -fx-border-width: 2; -fx-background-radius: 0; -fx-padding: 0;
+                          -fx-effect: dropshadow(one-pass-box, -riso-b, 0, 0, 5, 5); }
+.table-view .column-header-background { -fx-background-color: -riso-b; }
+.table-view .column-header, .table-view .filler { -fx-background-color: transparent; -fx-border-color: transparent; -fx-padding: 6 4; }
+.table-view .column-header .label { -fx-text-fill: -riso-b-text; -fx-font-family: 'Space Mono'; -fx-font-weight: bold; -fx-font-size: 11px; }
+.table-row-cell { -fx-background-color: -riso-card; -fx-border-color: transparent; -fx-cell-size: 28; }
+.table-row-cell:odd { -fx-background-color: -riso-row-alt; }
+.table-row-cell:hover { -fx-background-color: -riso-hover; }
+.table-row-cell:selected, .list-cell:selected { -fx-background-color: -riso-select; }
+.table-row-cell:selected .table-cell, .list-cell:selected { -fx-text-fill: -riso-ink; }
+.table-cell { -fx-text-fill: -riso-ink; -fx-font-family: 'Space Mono'; -fx-font-size: 12px; }
+.table-cell.best { -fx-background-color: -riso-a; -fx-text-fill: -riso-a-text; -fx-font-weight: bold; }
+.table-cell.na { -fx-text-fill: -riso-ink-soft; }
+.list-cell { -fx-background-color: -riso-card; -fx-text-fill: -riso-ink; }
+
+/* ---------- titled panes / cards ---------- */
+.titled-pane > .title { -fx-background-color: -riso-b; -fx-background-radius: 0; -fx-border-color: -riso-line; -fx-border-width: 2; }
+.titled-pane > .title > .text { -fx-fill: -riso-b-text; -fx-font-weight: bold; }
+.titled-pane > .title > .arrow-button > .arrow { -fx-background-color: -riso-b-text; }
+.titled-pane > .content { -fx-background-color: -riso-card; -fx-border-color: -riso-line; -fx-border-width: 0 2 2 2; }
+
+/* ---------- chips ---------- */
+.chip { -fx-background-color: -riso-a; -fx-background-radius: 0; -fx-border-color: -riso-line; -fx-border-width: 1.5; -fx-padding: 3 4 3 10; }
+.chip .label { -fx-text-fill: -riso-a-text; }
+.chip-remove { -fx-background-color: transparent; -fx-border-width: 0; -fx-padding: 0 6; -fx-effect: null; }
+.chip-remove:hover { -fx-background-color: transparent; -fx-text-fill: -riso-ink; }
+
+/* ---------- scroll bars, panes ---------- */
+.scroll-bar { -fx-background-color: transparent; }
+.scroll-bar .thumb { -fx-background-color: -riso-ink-soft; -fx-background-radius: 0; }
+.scroll-bar .increment-button, .scroll-bar .decrement-button { -fx-background-color: transparent; -fx-padding: 2; }
+.scroll-pane, .scroll-pane > .viewport { -fx-background-color: transparent; }
+.split-pane { -fx-background-color: transparent; -fx-padding: 0; }
+.split-pane > .split-pane-divider { -fx-background-color: -riso-line; -fx-padding: 0 1 0 0; }
+
+/* ---------- JavaFX chart nodes ---------- */
+.chart-plot-background { -fx-background-color: -riso-card; }
+.chart-vertical-grid-lines, .chart-horizontal-grid-lines { -fx-stroke: -riso-row-alt; }
+.axis { -fx-tick-label-fill: -riso-ink; -fx-font-family: 'Space Mono'; }
+.axis-label, .chart-title, .chart-legend .label { -fx-text-fill: -riso-ink; }
+.chart-legend { -fx-background-color: transparent; }
+
+/* ---------- light/dark switch in the top bar ---------- */
+.theme-toggle { -fx-background-color: -riso-card; -fx-font-family: 'Space Mono'; -fx-font-size: 12px; }
+
+/* ---------- chart lines and scatter dots (JavaFX charts) ---------- */
+.chart-series-line { -fx-stroke-width: 2.5px; }
+.chart-symbol { -fx-background-radius: 6px; -fx-padding: 4px; }
+.axis > .axis-label { -fx-text-fill: -riso-ink-soft; }
+/* season picker inside a comparison chip (the comparison is of players; the season can be changed here) */
+.chip .combo-box { -fx-background-color: -riso-card; -fx-border-color: -riso-line; -fx-border-width: 1; -fx-padding: 0 2; -fx-font-size: 12px; }
+.chip .combo-box .list-cell { -fx-padding: 1 4; }

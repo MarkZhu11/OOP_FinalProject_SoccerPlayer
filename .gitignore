@@ -1,0 +1,12 @@
+# build
+target/
+*.class
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+# python pipeline caches (raw StatsBomb downloads are ~0.5 GB)
+tools/pipeline/raw/
+tools/pipeline/data/
+__pycache__/

@@ -1,0 +1,10 @@
+shot_id,match_id,source,competition,season_start,date,team,opponent,is_home,tm_player_id,player,period,minute,x_m,y_m,distance_m,angle_deg,body_part,situation,outcome,provider_xg,xg_v2
+5,100,statsbomb,La Liga,2015,2015-08-23,FC Fixture,Athletic Club,false,6,Striker Six,2,80,80.0,30.0,25.3,16.0,RIGHT_FOOT,OPEN_PLAY,BLOCKED,0.02,0.03
+1,100,statsbomb,La Liga,2015,2015-08-23,Athletic Club,FC Fixture,true,,Aritz Aduriz,1,10,94.5,30.0,11.3,30.5,RIGHT_FOOT,OPEN_PLAY,SAVED,0.08,0.09
+2,100,statsbomb,La Liga,2015,2015-08-23,FC Fixture,Athletic Club,false,1,Luis Suárez,1,20,99.0,34.0,6.0,62.0,LEFT_FOOT,ASSISTED,GOAL,0.40,0.38
+3,100,statsbomb,La Liga,2015,2015-08-23,FC Fixture,Athletic Club,false,1,Luis Suárez,2,55,94.0,34.0,11.0,36.5,RIGHT_FOOT,PENALTY,GOAL,0.76,0.76
+4,100,statsbomb,La Liga,2015,2015-08-23,FC Fixture,Athletic Club,false,1,Luis Suárez,2,70,100.0,36.0,5.39,60.0,HEAD,CORNER,OFF_TARGET,0.10,0.12
+6,200,wyscout,La Liga,2017,2017-09-10,FC Fixture,Getafe,true,1,Luis Suárez,1,5,90.0,34.0,15.0,27.4,RIGHT_FOOT,FAST_BREAK,GOAL,,0.20
+7,200,wyscout,La Liga,2017,2017-09-10,Getafe,FC Fixture,false,,Jorge Molina,2,60,88.0,30.0,17.5,22.0,RIGHT_FOOT,OPEN_PLAY,OFF_TARGET,,0.05
+8,200,wyscout,La Liga,2017,2017-09-10,Getafe,FC Fixture,false,,Bad Angle,2,61,88.0,30.0,17.5,200.0,RIGHT_FOOT,OPEN_PLAY,OFF_TARGET,,0.05
+9,200,wyscout,La Liga,2017,2017-09-10,Getafe,FC Fixture,false,,No Xg,2,62,88.0,30.0,17.5,22.0,RIGHT_FOOT,OPEN_PLAY,OFF_TARGET,,

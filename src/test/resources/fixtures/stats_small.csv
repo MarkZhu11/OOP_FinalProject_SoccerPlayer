@@ -1,0 +1,7 @@
+key,label,category,kind,higher_is_better,availability,radar_axis,description
+goals,Goals,SCORING,COUNT,true,all,true,"Goals scored, penalties included"
+xa,Expected assists (xA),CREATING,COUNT,true,event,true,Expected assists
+key_passes,Key passes,CREATING,COUNT,true,event,true,Passes that set up a shot
+aerials_lost,Aerial duels lost,AERIAL,COUNT,false,event,false,Aerial duels lost
+tackles_won,Tackles won,DEFENDING,COUNT,true,event,true,Tackles that won the ball
+pass_completion_pct,Pass completion %,RATIO,RATIO,true,event,false,Passes completed per pass attempted (in %)
